@@ -1,0 +1,27 @@
+LABORATORIO DE METANALISE E TSA — PUBLICACAO AUTOMATICA
+
+1) Crie uma conta em https://github.com/ (se ainda nao tiver).
+2) Crie um repositorio chamado laboratorio-metanalise-tsa.
+3) Para GitHub Free + Pages gratuito, deixe o repositorio PUBLICO.
+   ATENCAO: o codigo e os arquivos desse repositorio ficarao publicos.
+4) Envie todos os arquivos e pastas deste pacote para a raiz do repositorio,
+   preservando a pasta .github/workflows.
+5) No repositorio, abra Settings > Pages.
+6) Em Build and deployment > Source, selecione GitHub Actions.
+7) Abra Actions e aguarde o workflow "Publicar Laboratorio Metanalise e TSA"
+   terminar com sucesso.
+8) O endereco sera exibido em Settings > Pages, normalmente:
+   https://SEU-USUARIO.github.io/laboratorio-metanalise-tsa/
+
+COMO PUBLICAR ATUALIZACOES
+- Substitua index.html pela nova versao do laboratorio.
+- Edite version.json e aumente o numero da versao (ex.: 1.0.0 para 1.1.0).
+- Envie/commit as alteracoes na branch main.
+- O GitHub Actions publica automaticamente.
+- Quem estiver com uma versao antiga aberta vera um aviso de atualizacao
+  em ate 5 minutos; ao clicar, a pagina recarrega com a versao nova.
+
+IMPORTANTE
+- O aviso verifica a versao publicada; nao atualiza silenciosamente a pagina.
+- Nao coloque dados pessoais, dados de pacientes, senhas ou informacoes privadas.
+- O endereco github.io e gratuito; dominio proprio e opcional e normalmente pago.
